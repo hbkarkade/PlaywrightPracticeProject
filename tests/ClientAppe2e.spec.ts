@@ -2,6 +2,8 @@ import { test, expect } from "@playwright/test";
 import { POManager } from "../PageObject_ts/POManager";
 import { getClientAppCredentials } from "../utils_ts/testCredentials";
 
+//Author: Hemant Karkade
+
 const productName = "ZARA COAT 3";
 
 test('end to end automation for client app', async ({page}) =>
