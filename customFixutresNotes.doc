@@ -1,0 +1,33 @@
+/*
+In order to optimise the test cases:
+
+1. Storage state: 
+Save the authentication/bearer token in a variable and use it across the test cases instead of logging in for each test case.
+in test.beforeAll() method, we can log in once and store the token in a variable. Then, we can use that token in subsequent test cases to authenticate requests. This will reduce the number of login requests and speed up the test execution.
+
+2. Script Injection:
+ call Login API
+ injecting the token into the local storage of the browser context.
+  This way, we can avoid logging in through the UI for each test case and directly access 
+  the authenticated state. 
+  We can use the page.evaluate() method to set the token in local storage before navigating to the application.
+We are using addInitScript method.
+
+3.Custom Fixtures:
+Defination: Custom fixtures are user-defined functions or objects that provide additional 
+functionality or data to test cases. They can be used to set up and tear down test environments, 
+provide test data, or perform common tasks that are needed across multiple test cases.
+In our case, we can create a custom fixture that handles the login process and provides the 
+authentication token to the test cases. This fixture can be defined in a separate file and 
+imported into the test files where it is needed. 
+By using custom fixtures, we can avoid duplicating the login code in each test case and 
+make our tests more maintainable and reusable.
+
+Custom Fixtures are the reusable unit of Setup and Tear down code that playwright inject into a 
+test by matching parameter names - runs before the test, 
+it uses object via use(), 
+after use function 
+whatever peice of code written will be treated as 
+tear down code and runs after the test.
+
+*/
