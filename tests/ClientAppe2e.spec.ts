@@ -6,7 +6,7 @@ import { getClientAppCredentials } from "../utils_ts/testCredentials";
 
 const productName = "ZARA COAT 3";
 
-test('end to end automation for client app', async ({page}) =>
+test('@Web end to end automation for client app', async ({page}) =>
     { 
    const { email, password } = getClientAppCredentials();
    // Creating object for the Login Page

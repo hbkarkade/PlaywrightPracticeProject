@@ -1,7 +1,7 @@
 const { test, expect } = require('@playwright/test');
 const { getClientAppCredentials } = require('../utils/testCredentials');
  
-test('Client App login 1', async ({ page }) => {
+test('@Web Client App login 1', async ({ page }) => {
    const { email, password } = getClientAppCredentials();
    await page.goto("https://rahulshettyacademy.com/client");
    await page.getByPlaceholder("email@example.com").fill(email);

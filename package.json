@@ -4,7 +4,12 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "npx playwright test tests/WebApiCodeRefactor.spec.js --headed"
+    "Regression": "npx playwright test",
+    "API": "npx playwright test --grep @API",
+    "Web": "npx playwright test --grep @Web",
+    "Safari": "npx playwright test --project=Safari",
+    "Chrome": "npx playwright test --project=Chrome",
+    "Firefox": "npx playwright test --project=Firefox"
   },
   "keywords": [],
   "author": "",

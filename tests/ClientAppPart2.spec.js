@@ -26,7 +26,7 @@ test.beforeAll(async({browser})=>
 
 });
 
-test('Test case 1', async () =>
+test('@API Test case 1', async () =>
     {
         const page = await webContext.newPage();
         await page.goto("https://rahulshettyacademy.com/client/#/auth/login");
