@@ -5,7 +5,7 @@ const { getClientAppCredentials } = require('../utils/testCredentials');
          
 const productName = "ZARA COAT 3";
 
-test('end to end automation for client app', async ({page}) =>
+test('@API end to end automation for client app', async ({page}) =>
     { 
          const { email, password } = getClientAppCredentials();
          // Creating object for the Login Page
