@@ -1,23 +1,29 @@
+
 {
-  "name": "playwrightpracticeproject",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "Regression": "npx playwright test",
-    "API": "npx playwright test --grep @API",
-    "Web": "npx playwright test --grep @Web",
-    "Safari": "npx playwright test --project=Safari",
-    "Chrome": "npx playwright test --project=Chrome",
-    "Firefox": "npx playwright test --project=Firefox"
-  },
-  "keywords": [],
-  "author": "",
+  "name": "playwright-practice-project",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Playwright automation framework using TypeScript and JavaScript",
   "license": "ISC",
   "type": "commonjs",
+  "scripts": {
+    "test": "playwright test",
+    "test:all": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:chromium": "playwright test --project=Chrome",
+    "test:firefox": "playwright test --project=Firefox",
+    "test:webkit": "playwright test --project=Safari",
+    "test:smoke": "playwright test --grep @Smoke",
+    "test:regression": "playwright test --grep @Regression",
+    "test:api": "playwright test --grep @API",
+    "test:web": "playwright test --grep @Web",
+    "test:report": "playwright show-report"
+  },
   "devDependencies": {
-    "@playwright/test": "^1.64.1",
-    "@types/node": "^26.6.5"
+    "@playwright/test": "1.64.1",
+    "@types/node": "^26.6.5",
+    "typescript": "^5.9.3"
   },
   "dependencies": {
     "exceljs": "^4.4.0"
